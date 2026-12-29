@@ -30,3 +30,11 @@ Centralized role-based web portal for managing the complete internship lifecycle
 | **Coordinator** | `neha.sharma@kiet.edu` | Approve opportunities, review applications & documents, monitor interns, export CSV reports |
 | **Company** | `hr@wipro-campus.demo` | Post opportunities, shortlist/select applicants, review progress, submit evaluations |
 | **Admin** | `admin@kiet.edu` | Manage users/roles/activation, approve companies, system reports, audit logs |
+
+| Team Member | Roll Number |
+|---|---|
+| Kishan Kumar Kasaudhan | 202401100200171 |
+| Khushboo Rajput | 202401100200170 |
+| Keshav Kumar | 202401100200169 |
+| Kavinabh Gautam | 202401100200168 |
+
